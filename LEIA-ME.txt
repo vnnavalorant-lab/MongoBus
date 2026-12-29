@@ -1,0 +1,13 @@
+MONGO BUS - Forge 1.20.1
+
+Precisa: JDK 17 e internet (no primeiro build o Gradle baixa Forge e GeckoLib).
+
+Compilar:      Windows: gradlew.bat build      Linux/Mac: ./gradlew build
+               O .jar sai em build/libs/
+Testar direto: gradlew.bat runClient
+
+Para jogar, coloque na pasta mods:
+  - o .jar de build/libs
+  - GeckoLib para Forge 1.20.1 (4.7.4 ou mais novo da série 4)
+
+No jogo: ovo gerador na aba "Ovos geradores", ou /summon mongobus:bus_mongo
